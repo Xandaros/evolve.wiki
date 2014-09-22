@@ -2,4 +2,5 @@
 Hopefully you'll learn something.
 
 ## Modding Resources
-* [Plugin Format](plugin_format)
+* [Plugin Format](Plugin-Format)
+* [Framework Functions](Framework-Functions)
